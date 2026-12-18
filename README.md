@@ -29,7 +29,7 @@ Name
 Role
 1
 Student 1
-Team Leader
+Team Leade
 2
 Student 2
 Frontend Developer
@@ -42,22 +42,6 @@ Database Developer
 5
 Student 5
 Tester
-
-Project Structure
-Student-Management-System/
-│
-├── index.html
-├── login.html
-├── dashboard.html
-├── students.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── backend/
-│   └── database.php
-├── README.md
-└── .gitignore
 8. Agile Development Approach
 The project will be developed using Agile methodology.
 Sprint 1: Requirement collection and UI design.
