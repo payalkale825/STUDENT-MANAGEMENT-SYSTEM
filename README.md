@@ -50,6 +50,22 @@ Database Developer
 Student 5
 Tester
 
+Project Structure
+Student-Management-System/
+│
+├── index.html
+├── login.html
+├── dashboard.html
+├── students.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── backend/
+│   └── database.php
+├── README.md
+└── .gitignore
+
 13. Agile Development Approach
 The project will be developed using Agile methodology.
 Sprint 1: Requirement collection and UI design.
