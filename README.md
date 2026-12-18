@@ -1,35 +1,42 @@
 # STUDENT-MANAGEMENT-SYSTEM
+
 The student management system is the web-based application designed to manage student information digitally.
 Student Management System
+
 1. Project Title
 Student Management System – Web Application
-2. Project Description
+
+3. Project Description
 The Student Management System is a web-based application designed to manage student information digitally. It helps administrators and teachers maintain student records efficiently.
 The system reduces manual paperwork and makes student information management easier.
-3. Objectives
+
+5. Objectives
 To maintain student records digitally.
 To add, update, delete and view student details.
 To reduce manual data entry.
 To provide an easy-to-use interface.
-4. Main Features
+
+7. Main Features
 Admin Login
 Add New Student
 View Student Details
 Update Student Information
 Delete Student Records
 Search Students
-5. Technologies Used
+
+9. Technologies Used
 Frontend: HTML, CSS, JavaScript
 Backend: PHP
 Database: MySQL
 Version Control: Git and GitHub
-6. Team Members
+
+11. Team Members
 Sr. No.
 Name
 Role
 1
 Student 1
-Team Leade
+Team Leader
 2
 Student 2
 Frontend Developer
@@ -42,24 +49,30 @@ Database Developer
 5
 Student 5
 Tester
-8. Agile Development Approach
+
+13. Agile Development Approach
 The project will be developed using Agile methodology.
 Sprint 1: Requirement collection and UI design.
 Sprint 2: Student registration and login.
 Sprint 3: Student record management.
 Sprint 4: Testing and bug fixing.
-9. How to Run the Project
+
+15. How to Run the Project
 Clone the GitHub repository.
 Install XAMPP.
 Place the project folder inside the htdocs directory.
 Start Apache and MySQL.
 Configure the database connection.
 Open the application in a browser.
-10. Future Enhancements
+
+17. Future Enhancements
 Student Attendance Management
 Report Generation
 Student Performance Tracking
-11. Repository
+
+18. Repository
 This repository contains the source code and documentation of the Student Management System.
+
 Project Type: Web Application
+
 Subject: Agile Process
